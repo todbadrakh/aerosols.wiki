@@ -1,1 +1,2 @@
-Welcome to the aerosols wiki!
+# Welcome to the documentation for the aerosols scripts used in the Shields group!
+## Odbadrakh, T. T., Gale, A. G., Ball, B. T., Temelso, B., Shields, G. C. Computation of Atmospheric Concentrations of Molecular Clusters from ab initio Thermochemistry. J. Vis. Exp. (158), e60964, doi:10.3791/60964 (2020).
