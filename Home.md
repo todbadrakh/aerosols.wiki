@@ -1,2 +1,3 @@
-# Welcome to the documentation for the aerosols scripts used in the Shields group!
-## Odbadrakh, T. T., Gale, A. G., Ball, B. T., Temelso, B., Shields, G. C. Computation of Atmospheric Concentrations of Molecular Clusters from ab initio Thermochemistry. J. Vis. Exp. (158), e60964, doi:10.3791/60964 (2020).
+# Aerosols Scripts
+
+Welcome to the documentation for the aerosols scripts used in the Shields group to investigate atmospheric aerosol prenucleation clusters. Details of the theory and methodology can be found in  [Odbadrakh et al. JoVE, 2020, e60964.](https://www.jove.com/video/60964/computation-atmospheric-concentrations-molecular-clusters-from-ab).
